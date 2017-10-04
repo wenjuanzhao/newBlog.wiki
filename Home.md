@@ -15,4 +15,50 @@ mongoose    操作mongodb数据库
 markdown    语法解析  解析html
 
 # 分块模块开发
-前台显示模块  API模块（ajax调用的接口） 后台管理模块
+前台显示模块   
+## mian   /
+
+/首页  
+
+/view内容页
+
+## API模块（ajax调用的接口）  /api
+
+/首页
+
+/register  游湖注册
+
+/login   用户登录的接口
+
+
+/comment   评论获取
+
+/comment/post   评论提交
+
+## 后台管理模块   /admin
+
+/    首页
+
+/category   用户列表
+
+/category/add   分类添加
+
+/category/edit   分类修改
+
+/category/delete   分类删除
+
+文章内容的管理
+
+/article    内容列表
+
+/article/add  内容增加
+
+/article/edit  内容编辑
+
+/article/delete   内容删除
+
+评论管理
+
+/comment   评论列表
+
+/comment/delete   评论删除  
