@@ -13,3 +13,6 @@ cookies     读写cookie
 ejs         模板引擎
 mongoose    操作mongodb数据库
 markdown    语法解析  解析html
+
+# 分块模块开发
+前台显示模块  API模块（ajax调用的接口） 后台管理模块
