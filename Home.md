@@ -26,7 +26,7 @@ markdown    语法解析  解析html
 
 /首页
 
-/register  游湖注册
+/register  用户注册
 
 /login   用户登录的接口
 
